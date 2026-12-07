@@ -3779,5 +3779,14 @@
   "Total balance:": "总余额：",
   "Unavailable": "不可用",
   "Used when the API key field is empty. The DEEPSEEK_API_KEY environment variable is the final fallback.": "当 API 密钥字段为空时使用。DEEPSEEK_API_KEY 环境变量作为最终回退。",
-  "Warning below": "警告阈值（余额低于）"
+  "Warning below": "警告阈值（余额低于）",
+  "Antigravity usage": "Antigravity 用量",
+  "Enable Antigravity usage": "启用 Antigravity 用量",
+  "Show Antigravity quota on the bar as a campfire. The flame is the 5-hour quota left and the wood is the weekly quota left. Polled with `agy usage --output-format json`.": "在状态栏用篝火显示 Antigravity 剩余额度。火焰是 5 小时剩余，柴火是周剩余。通过 agy usage --output-format json 每分钟获取一次。",
+  "Flame is the 5-hour quota left. Wood is the weekly quota left.": "火焰是 5 小时剩余额度，柴火是周剩余额度。",
+  "5-hour left:": "5 小时剩余：",
+  "Weekly left:": "本周剩余：",
+  "Fetch timeout (s)": "获取超时（秒）",
+  "agy not found": "找不到 agy",
+  "No quota data": "没有额度数据"
 }

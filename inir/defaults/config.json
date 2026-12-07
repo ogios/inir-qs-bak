@@ -650,6 +650,7 @@
             "resources": true,
             "codexUsage": true,
             "grokUsage": true,
+            "antigravityUsage": true,
             "deepseekBalance": true,
             "rightSidebarButton": true,
             "sysTray": true,
@@ -669,6 +670,7 @@
                 "separator",
                 "codexUsage",
                 "grokUsage",
+                "antigravityUsage",
                 "deepseekBalance",
                 "media"
             ],
@@ -727,6 +729,12 @@
             "requestDelaySeconds": 60,
             "cautionThreshold": 75,
             "warningThreshold": 90
+        },
+        "antigravityUsage": {
+            "enable": true,
+            "command": "",
+            "requestDelaySeconds": 60,
+            "fetchTimeoutSeconds": 50
         },
         "deepseekBalance": {
             "enable": true,

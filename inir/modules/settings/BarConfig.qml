@@ -838,6 +838,61 @@ ContentPage {
     }
 
     // ═══════════════════════════════════════════════════════════════════
+    // ANTIGRAVITY USAGE
+    // ═══════════════════════════════════════════════════════════════════
+    SettingsCardSection {
+        visible: root.isIiActive && !(Config.options?.settingsUi?.easyMode ?? false)
+        expanded: false
+        icon: "local_fire_department"
+        title: Translation.tr("Antigravity usage")
+
+        SettingsGroup {
+            StyledText {
+                Layout.fillWidth: true
+                text: Translation.tr("Show Antigravity quota on the bar as a campfire. The flame is the 5-hour quota left and the wood is the weekly quota left. Polled with `agy usage --output-format json`.")
+                color: Appearance.colors.colSubtext
+                font.pixelSize: Appearance.font.pixelSize.smaller
+                wrapMode: Text.WordWrap
+            }
+
+            ConfigRow {
+                uniform: true
+                SettingsSwitch {
+                    buttonIcon: "visibility"
+                    text: Translation.tr("Enable Antigravity usage")
+                    checked: Config.options?.bar?.antigravityUsage?.enable ?? true
+                    onCheckedChanged: Config.setNestedValue("bar.antigravityUsage.enable", checked)
+                }
+                Item { Layout.fillWidth: true }
+            }
+
+            SettingsDivider {}
+
+            ConfigRow {
+                uniform: true
+                ConfigSpinBox {
+                    icon: "schedule"
+                    text: Translation.tr("Refresh delay (s)")
+                    value: Config.options?.bar?.antigravityUsage?.requestDelaySeconds ?? 60
+                    from: 30
+                    to: 3600
+                    stepSize: 5
+                    onValueChanged: Config.setNestedValue("bar.antigravityUsage.requestDelaySeconds", value)
+                }
+                ConfigSpinBox {
+                    icon: "timer"
+                    text: Translation.tr("Fetch timeout (s)")
+                    value: Config.options?.bar?.antigravityUsage?.fetchTimeoutSeconds ?? 50
+                    from: 20
+                    to: 180
+                    stepSize: 5
+                    onValueChanged: Config.setNestedValue("bar.antigravityUsage.fetchTimeoutSeconds", value)
+                }
+            }
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════════
     // DEEPSEEK BALANCE
     // ═══════════════════════════════════════════════════════════════════
     SettingsCardSection {
